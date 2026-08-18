@@ -20,7 +20,7 @@ amount3 = price3 * quantity3
 
 
 discount = float(input("Enter Discount (%): "))
-subtotal = price1 + price2 + price3
+subtotal = amount1 + amount2 + amount3
 discount = subtotal * (discount / 100)
 totalamount = subtotal - discount
 
